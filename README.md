@@ -53,8 +53,6 @@ The Next-Generation ESP32 Railway Automation System is a sophisticated IoT solut
 ```
 RailwayCrossingSystem/
 ├── RailwayCrossingSystem.ino  # Main Arduino sketch
-├── .gitignore                 # Excludes build files
-├── LICENSE                    # MIT License file
 └── README.md                  # Comprehensive project documentation
 ```
 
@@ -241,20 +239,14 @@ Contributions are welcome! To contribute:
 5. Push to your fork (`git push origin feature/your-feature`).
 6. Submit a pull request with a detailed description.
 
-## License
-
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
 ## Contact
 
-For support, open an issue on [GitHub](https://github.com) or email [sm.abdulhasib.bd@gmail.com](mailto:sm.abdulhasib.bd@gmail.com).
-
+For support, open an issue on [GitHub](https://github.com) 
 ## Acknowledgments
 
 - [ESP32 Arduino Core](https://github.com/espressif/arduino-esp32) for the base framework.
 - [ESP Mail Client Library](https://github.com/mobizt/ESP-Mail-Client) for email functionality.
 - [ESP32 Servo Library](https://github.com/madhephaestus/ESP32Servo) for servo control.
 
-## Revision History
 
-- **Last Updated**: 02:56 AM +06, Saturday, June 07, 2025
